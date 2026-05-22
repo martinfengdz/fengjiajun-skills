@@ -1,0 +1,38 @@
+# 环境变量
+.env
+*.env
+
+# 运行时数据
+logs/
+sessions/
+memories/
+cache/
+audio_cache/
+image_cache/
+sandboxes/
+state.db
+state.db-shm
+state.db-wal
+gateway.lock
+auth.lock
+
+# 系统文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
